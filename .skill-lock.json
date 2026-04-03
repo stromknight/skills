@@ -1,0 +1,206 @@
+{
+  "version": 3,
+  "skills": {
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "skillFolderHash": "c2f31172b6f256272305a5e6e7228b258446899f",
+      "installedAt": "2026-02-05T09:15:28.125Z",
+      "updatedAt": "2026-02-05T09:15:28.125Z"
+    },
+    "baoyu-danger-gemini-web": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-danger-gemini-web/SKILL.md",
+      "skillFolderHash": "b1b53840c0dd5854bc190474baba943c2bf3b9e2",
+      "pluginName": "ai-generation-skills",
+      "installedAt": "2026-03-02T01:39:23.523Z",
+      "updatedAt": "2026-03-02T01:39:23.523Z"
+    },
+    "baoyu-image-gen": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-image-gen/SKILL.md",
+      "skillFolderHash": "442c9d80246696202027d7a4af24a4c4a0e693ad",
+      "pluginName": "ai-generation-skills",
+      "installedAt": "2026-03-02T01:39:23.647Z",
+      "updatedAt": "2026-03-02T01:39:23.647Z"
+    },
+    "baoyu-article-illustrator": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-article-illustrator/SKILL.md",
+      "skillFolderHash": "b3a6b8a2cfa3fba69e1ed49e7bdfdf6323bf1d01",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-02T01:39:23.766Z",
+      "updatedAt": "2026-03-02T01:39:23.766Z"
+    },
+    "baoyu-comic": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-comic/SKILL.md",
+      "skillFolderHash": "67f849e3cfbb74e0229f0961a47ec5f2764b4f66",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-02T01:39:23.885Z",
+      "updatedAt": "2026-03-02T01:39:23.885Z"
+    },
+    "baoyu-cover-image": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-cover-image/SKILL.md",
+      "skillFolderHash": "ea268bfc74140f782ab4de975c5e981fd3007eea",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-02T01:39:24.000Z",
+      "updatedAt": "2026-03-02T01:39:24.000Z"
+    },
+    "baoyu-infographic": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-infographic/SKILL.md",
+      "skillFolderHash": "90a5b7eeb841c56f87af8d9f996765d88064afa5",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-02T01:39:24.111Z",
+      "updatedAt": "2026-03-02T01:39:24.111Z"
+    },
+    "baoyu-post-to-wechat": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-post-to-wechat/SKILL.md",
+      "skillFolderHash": "69f5f009133e7ba71fbbc2f04e216c108890102f",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-02T01:39:24.223Z",
+      "updatedAt": "2026-03-02T01:39:24.223Z"
+    },
+    "baoyu-post-to-x": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-post-to-x/SKILL.md",
+      "skillFolderHash": "94d1a57a5d53c38903df02b158a99d091b407e70",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-02T01:39:24.339Z",
+      "updatedAt": "2026-03-02T01:39:24.339Z"
+    },
+    "baoyu-slide-deck": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-slide-deck/SKILL.md",
+      "skillFolderHash": "1fee3ab1c1a9b28615c4ea4360fa8550070cedeb",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-02T01:39:24.453Z",
+      "updatedAt": "2026-03-02T01:39:24.453Z"
+    },
+    "baoyu-xhs-images": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-xhs-images/SKILL.md",
+      "skillFolderHash": "e4ed46eb37c088abfc5ecd95130634a7fbd0a3d0",
+      "pluginName": "content-skills",
+      "installedAt": "2026-03-02T01:39:24.568Z",
+      "updatedAt": "2026-03-02T01:39:24.568Z"
+    },
+    "baoyu-compress-image": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-compress-image/SKILL.md",
+      "skillFolderHash": "32a548c0ef7930b219a5761d7a48e64ae6d0f546",
+      "pluginName": "utility-skills",
+      "installedAt": "2026-03-02T01:39:24.689Z",
+      "updatedAt": "2026-03-02T01:39:24.689Z"
+    },
+    "baoyu-danger-x-to-markdown": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-danger-x-to-markdown/SKILL.md",
+      "skillFolderHash": "e7b017b1b8139d7b40db2899650530a3c0efbadd",
+      "pluginName": "utility-skills",
+      "installedAt": "2026-03-02T01:39:24.805Z",
+      "updatedAt": "2026-03-02T01:39:24.805Z"
+    },
+    "baoyu-format-markdown": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-format-markdown/SKILL.md",
+      "skillFolderHash": "70ada52156652cf2a206157ceed4a7c2a975a208",
+      "pluginName": "utility-skills",
+      "installedAt": "2026-03-02T01:39:24.923Z",
+      "updatedAt": "2026-03-02T01:39:24.923Z"
+    },
+    "baoyu-markdown-to-html": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-markdown-to-html/SKILL.md",
+      "skillFolderHash": "6e321d7bd1f539b4412587574aae562ea3d7c640",
+      "pluginName": "utility-skills",
+      "installedAt": "2026-03-02T01:39:25.038Z",
+      "updatedAt": "2026-03-02T01:39:25.038Z"
+    },
+    "baoyu-url-to-markdown": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": "skills/baoyu-url-to-markdown/SKILL.md",
+      "skillFolderHash": "fcf44c4b0fd9e7bff80fe665d78ded27fb7f2d5e",
+      "pluginName": "utility-skills",
+      "installedAt": "2026-03-02T01:39:25.154Z",
+      "updatedAt": "2026-03-02T01:39:25.154Z"
+    },
+    "release-skills": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jimliu/baoyu-skills.git",
+      "skillPath": ".claude/skills/release-skills/SKILL.md",
+      "skillFolderHash": "21ad706247772e943cd7a74419e191142814ebdd",
+      "installedAt": "2026-03-02T01:39:25.268Z",
+      "updatedAt": "2026-03-02T01:39:25.268Z"
+    },
+    "swagger-doc-creator": {
+      "source": "jeremylongshore/claude-code-plugins-plus-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jeremylongshore/claude-code-plugins-plus-skills.git",
+      "skillPath": "planned-skills/generated/15-api-development/swagger-doc-creator/SKILL.md",
+      "skillFolderHash": "d479f739d361d689217604dca7870a20c3f42a63",
+      "installedAt": "2026-03-16T09:16:17.580Z",
+      "updatedAt": "2026-03-16T09:16:17.580Z"
+    }
+  },
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "antigravity",
+    "cline",
+    "codex",
+    "cursor",
+    "deepagents",
+    "gemini-cli",
+    "github-copilot",
+    "kimi-cli",
+    "opencode",
+    "warp",
+    "augment",
+    "claude-code",
+    "openclaw",
+    "codebuddy",
+    "command-code",
+    "continue",
+    "crush",
+    "droid"
+  ]
+}

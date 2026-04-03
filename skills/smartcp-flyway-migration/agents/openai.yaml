@@ -1,0 +1,4 @@
+interface:
+  display_name: "SmartCP Flyway Migration"
+  short_description: "Enforce Flyway migrations for SmartCP DB schema changes"
+  default_prompt: "Apply SmartCP DB changes through Flyway migration scripts and run migration-related quality checks."

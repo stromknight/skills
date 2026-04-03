@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "webhook": { "command": "/Users/stromknight.zhu/.bun/bin/bun", "args": ["./webhook.ts"] }
+  }
+}
